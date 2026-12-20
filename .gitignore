@@ -1,2 +1,12 @@
-# Project exclude paths
-/target/
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Java build output
+out/
+target/
+*.class
+
+# OS files
+.DS_Store
+Thumbs.db
